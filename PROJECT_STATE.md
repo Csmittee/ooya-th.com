@@ -1,9 +1,10 @@
 # PROJECT_STATE.md — ooya-th.com
-> Version 1.4 — 2026-11-11
-> Changes: JavaScript added (public/js/ooya.js), glass blocks, OOYA background words, JS leaves and butterflies, new mascot eyes (CC_SESSION_ooya_js_glass_bg_v1); sticky mascot marked DONE (owner QA passed)
-> Previous: Version 1.3 — 2026-11-11 (mascot moved to a fixed small figure at the bottom, scroll-driven walk and gestures (CC_SESSION_ooya_mascot_sticky_v1); mascot entrance + leaves marked DONE)
+> Version 1.5 — 2026-11-28
+> Changes: pointer line to lanes/ooya-th.com.md (White House v0.11 lane pilot) (CC_PROMPT_wh_v0.10_upgrade_v1.0)
+> Previous: Version 1.4 — 2026-11-11 (JavaScript added (public/js/ooya.js), glass blocks, OOYA background words, JS leaves and butterflies, new mascot eyes (CC_SESSION_ooya_js_glass_bg_v1); sticky mascot marked DONE (owner QA passed))
 
 Status words follow WF-6.
+Where we are now: `lanes/ooya-th.com.md` (overwritten at every close that touched this site; not served, output is `public/`).
 
 ## Status
 | Item | Status |
