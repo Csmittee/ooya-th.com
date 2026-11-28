@@ -1,8 +1,16 @@
 # CC_CHAT_LOG.md — ooya-th.com
-> Version 1.4 — 2026-11-11
-> Changes: CC_SESSION_ooya_js_glass_bg_v1 entry added
-> Previous: Version 1.3 — 2026-11-11 (CC_SESSION_ooya_mascot_sticky_v1 entry added)
+> Version 1.5 — 2026-11-28
+> Changes: CC_PROMPT_wh_v0.10_upgrade_v1.0 entry added
+> Previous: Version 1.4 — 2026-11-11 (CC_SESSION_ooya_js_glass_bg_v1 entry added)
 
+---
+## 2026-11-28 — CC_PROMPT_wh_v0.10_upgrade_v1.0 (White House lane pilot; companion to the central PR of the same order)
+**Did:** 4 paths: lanes/ooya-th.com.md (NEW, v1.0, 16 lines, outside `public/`), CLAUDE.md 1.2 (one Lane line), PROJECT_STATE.md 1.5 (one pointer line), this log 1.5. `public/`, `_headers`, `_redirects` untouched.
+**Updated:** NONE (no rules in this repo).
+**New files:** lanes/ooya-th.com.md (no status word; status words live in the Chat project only).
+**Pending Chat verify:** H1 hash and diff = the 4 paths, Cloudflare Pages deploy green; H2 lane read (no status word, no secret).
+**Flags:** NOT VERIFIED LIVE. Order text said White House v0.10; White-house was v0.11 on 2026-11-28 and the owner chose to upgrade to v0.11. Ooya README.md still says "no JavaScript" (not in this order). ooya-th.com#5 read 2026-11-28: steps 1, 3, 4, 5 PASS, step 2 unset, ALL DONE ticked = INCOMPLETE by CC_SKILL Section 8 (central ledger row still PENDING; not changed here).
+**Previous PR QA:** janishammer-central#68 INCOMPLETE and janishammer-home#13 INCOMPLETE, both carried over per the order. **Owner QA:** n/a — covered by the central PR of this order.
 ---
 
 ## 2026-11-11 — CC_SESSION_ooya_js_glass_bg_v1
