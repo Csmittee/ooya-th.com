@@ -1,7 +1,8 @@
 # CLAUDE.md — ooya-th.com (seed)
-> Version 1.2 — 2026-11-28
-> Changes: one Lane line (lanes/ooya-th.com.md, White House v0.11 lane pilot) (CC_PROMPT_wh_v0.10_upgrade_v1.0)
-> Previous: Version 1.1 — 2026-11-11 (constraint 1 rewritten (JavaScript is a situational choice, owner 2026-11-11); JS files under 800 lines; read path `.claude/rules/` → `rules/` (CC_SESSION_ooya_js_glass_bg_v1))
+> Version 1.3 — 2026-12-01
+> Changes: Standard line (CC_PROMPT_wh_v0.13_cascade_v1.0)
+> Previous: Version 1.2 — 2026-11-28 (one Lane line (lanes/ooya-th.com.md, White House v0.11 lane pilot) (CC_PROMPT_wh_v0.10_upgrade_v1.0)). Earlier: Version 1.1 — 2026-11-11 (constraint 1 rewritten (JavaScript is a situational choice, owner 2026-11-11); JS files under 800 lines; read path `.claude/rules/` → `rules/` (CC_SESSION_ooya_js_glass_bg_v1))
+> Standard: White House v0.13 (via janishammer-central WH_STANDARD.md)
 
 Project: Ooya — stand-alone shop site, Thai main (`/`), English second (`/en/`). Hosted on Cloudflare Pages, output directory `public`.
 Owner: Chairit Smittee (Csmittee) — one person, GitHub browser only, no local terminal.
