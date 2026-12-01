@@ -1,9 +1,17 @@
 # CC_CHAT_LOG.md — ooya-th.com
-> Version 1.5 — 2026-11-28
-> Changes: CC_PROMPT_wh_v0.10_upgrade_v1.0 entry added
-> Previous: Version 1.4 — 2026-11-11 (CC_SESSION_ooya_js_glass_bg_v1 entry added)
+> Version 1.6 — 2026-12-01
+> Changes: CC_PROMPT_wh_v0.13_cascade_v1.0 entry added
+> Previous: Version 1.5 — 2026-11-28 (CC_PROMPT_wh_v0.10_upgrade_v1.0 entry added). Earlier: Version 1.4 — 2026-11-11 (CC_SESSION_ooya_js_glass_bg_v1 entry added)
 
 ---
+## 2026-12-01 — CC_PROMPT_wh_v0.13_cascade_v1.0 (White House v0.13 cascade; site PR ooya-th.com#7, central PR janishammer-central#83)
+**Did:** 4 paths: CLAUDE.md 1.3 (Standard line v0.13, new), .github/pull_request_template.md (WF-11 rules added; Block A unchanged), lanes/ooya-th.com.md v1.1 (rewritten at close, no status word), this log; `public/` untouched. No page, style, script, picture, generator, workflow, `_redirects`, `_headers` or function touched.
+**Updated:** NONE (no rule file in this repo). **New files:** NONE.
+**Pending Chat verify:** H1 merged diff = the listed paths only; H2 Cloudflare Pages deploy of the merge (branch control UNVERIFIED here; if a main deploy fails while its branch preview passed, the owner sets Preview branch = None and retries).
+**Flags:** documents only, injector untouched, no WORKER CHANGE; NOT VERIFIED LIVE (Cloudflare deploy of this PR). ooya-th.com#5 read 2026-12-01: step 2 still unset = INCOMPLETE (not changed here).
+**Previous PR QA:** janishammer-central#68 PASS (closed by CC from ticks 2026-12-01); bicu-website#5 PASS (owner in chat). **Owner QA:** n/a — covered by janishammer-central#83 (documents only, NO STEPS, no boxes).
+---
+
 ## 2026-11-28 — CC_PROMPT_wh_v0.10_upgrade_v1.0 (White House lane pilot; companion to the central PR of the same order)
 **Did:** 4 paths: lanes/ooya-th.com.md (NEW, v1.0, 16 lines, outside `public/`), CLAUDE.md 1.2 (one Lane line), PROJECT_STATE.md 1.5 (one pointer line), this log 1.5. `public/`, `_headers`, `_redirects` untouched.
 **Updated:** NONE (no rules in this repo).
